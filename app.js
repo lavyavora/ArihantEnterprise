@@ -107,7 +107,7 @@
   // Layout: Row 1 = 2 landscape (span-6), Row 2 = 3 portrait (span-4-tall)
   const GALLERY = [
     {
-      src: "images/xerox-machines.jpg",
+      src: "xerox-machines.jpg",
       alt: "Inside Arihant Enterprise showing dual heavy-duty xerox machines, lamination machine, passport photo samples, and stocked stationery shelves",
       category: "Equipment",
       title: "Dual Xerox & Lamination Workstation",
