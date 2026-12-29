@@ -115,7 +115,7 @@
       layout: "span-6"
     },
     {
-      src: "images/services-board.jpg",
+      src: "services-board.jpg",
       alt: "Official Arihant Enterprise services signboard listing Marriage Certificate, Gumasta, Aadhaar, PAN, Affidavit, Notary, GST, Banner, Vinyl and Rubber Stamp services",
       category: "Services Board",
       title: "Complete List of Document & Print Services",
@@ -123,7 +123,7 @@
       layout: "span-6"
     },
     {
-      src: "images/shop-front.jpg",
+      src: "shop-front.jpg",
       alt: "Arihant Enterprise storefront at Shop No. 27, Sai Infotech decorated with marigold garland and bright yellow signage",
       category: "Storefront",
       title: "Shop No. 27, Sai Infotech Entrance",
@@ -131,7 +131,7 @@
       layout: "span-4-tall"
     },
     {
-      src: "images/custom-mugs.jpg",
+      src: "custom-mugs.jpg",
       alt: "Custom printed photo mugs starting at ₹250, LED magic photo mirror, printed mobile covers, water bottle and payment QR codes",
       category: "From ₹250",
       title: "Printed Mugs, Mirrors & Phone Covers",
@@ -139,7 +139,7 @@
       layout: "span-4-tall"
     },
     {
-      src: "images/gift-display.jpg",
+      src: "gift-display.jpg",
       alt: "Personalised gift wall display showing red heart cushion, magic sequin photo cushion, printed T-shirt, craft stickers and payment QR codes",
       category: "Custom Gifts",
       title: "Cushions, T-Shirts & Craft Wall",
